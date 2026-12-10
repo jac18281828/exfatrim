@@ -31,7 +31,7 @@ check: format-check test integration
 
 install: all
 	install -d $(DESTDIR)$(PREFIX)/bin
-	install -m 755 exfatrim $(DESTDIR)$(PREFIX)/bin/exfatrim
+	install -s -m 755 exfatrim $(DESTDIR)$(PREFIX)/bin/exfatrim
 
 format:
 	$(CLANG_FORMAT) -i $(FORMAT_FILES)
